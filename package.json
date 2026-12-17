@@ -1,0 +1,31 @@
+{
+  "name": "garlicville",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --port 5430 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host --port 5431 --strictPort",
+    "build:test": "VITE_GV_TEST=1 vite build --outDir dist-test",
+    "preview:test": "vite preview --outDir dist-test --port 5432 --strictPort",
+    "test": "tsc --noEmit && node --test --test-reporter=dot 'tools/tests/*.test.ts'",
+    "sim": "node tools/sim.ts",
+    "mutate": "node tools/mutate.ts"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.0",
+    "@types/node": "^26.6.6",
+    "puppeteer-core": "^25.16.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5"
+  },
+  "dependencies": {
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.0",
+    "@capacitor/haptics": "^8.0.2",
+    "@capacitor/ios": "^8.6.0",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/status-bar": "^8.0.4"
+  }
+}

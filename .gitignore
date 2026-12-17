@@ -1,0 +1,20 @@
+node_modules/
+dist/
+dist-test/
+tools/out/
+ios/App/App/public/
+ios/App/build/
+ios/App/Pods/
+build/
+DerivedData/
+xcuserdata/
+.DS_Store
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.ipa
+*.xcarchive
+*.dSYM
+* 2.*

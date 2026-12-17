@@ -1,0 +1,7 @@
+{
+  "appId": "com.tatlidil.garlicville",
+  "appName": "Garlicville",
+  "webDir": "dist",
+  "backgroundColor": "#1d1338",
+  "ios": { "contentInset": "never", "scrollEnabled": false, "limitsNavigationsToAppBoundDomains": false }
+}
